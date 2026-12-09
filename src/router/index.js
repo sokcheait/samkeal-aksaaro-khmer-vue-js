@@ -1,8 +1,8 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import { useAuthStore } from '../stores/auth';
 import Home from '../pages/Home.vue';
-import Login from '../pages/Login.vue';
-import Register from '../pages/Register.vue';
+import Login from '../pages/auth/Login.vue';
+import Register from '../pages/auth/Register.vue';
 import Dashboard from '../pages/Dashboard.vue';
 import OcrPage from '../pages/OcrPage.vue';
 import FaceCompare from '../pages/FaceCompare.vue';

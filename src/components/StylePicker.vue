@@ -1,6 +1,7 @@
 <script setup>
 import { ref, onMounted, onUnmounted } from 'vue';
 import { STYLES, useStyleStore } from '../stores/style';
+import { Palette } from '@lucide/vue';
 
 const styles = useStyleStore();
 const open = ref(false);
@@ -62,13 +63,7 @@ onUnmounted(() => {
             class="grid size-9 place-items-center rounded-lg border border-line bg-panel text-muted transition hover:border-accent hover:text-accent focus:outline-none focus:ring-2 focus:ring-accent/30"
             @click="toggle"
         >
-            <!-- Palette icon -->
-            <svg class="size-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <path d="M12 22a10 10 0 0 1 0-20c4 0 6 3 6 5.5a3.5 3.5 0 0 1-3.5 3.5c-1 0-1.5-.5-1.5-1.5v-1" />
-                <circle cx="7.5" cy="10.5" r="1.2" fill="currentColor" stroke="none" />
-                <circle cx="12" cy="7.5" r="1.2" fill="currentColor" stroke="none" />
-                <circle cx="16.5" cy="10.5" r="1.2" fill="currentColor" stroke="none" />
-            </svg>
+            <Palette class="size-4" aria-hidden="true" />
         </button>
 
         <!-- Dropdown -->

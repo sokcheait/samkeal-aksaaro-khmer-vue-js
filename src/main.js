@@ -5,6 +5,7 @@ import { router } from './router';
 import { useAuthStore } from './stores/auth';
 import { useStyleStore } from './stores/style';
 import '../resources/css/app.css';
+import 'flag-icons/css/flag-icons.min.css';
 
 const app = createApp(App);
 app.use(createPinia());

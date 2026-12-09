@@ -19,9 +19,9 @@ const isStyle = (v) => STYLES.some((s) => s.id === v);
 function load() {
     try {
         const v = localStorage.getItem(KEY);
-        return isStyle(v) ? v : 'console';   // default style
+        return isStyle(v) ? v : 'ocean';   // default style
     } catch {
-        return 'console';
+        return 'ocean';
     }
 }
 
